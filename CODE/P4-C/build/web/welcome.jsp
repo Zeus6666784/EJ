@@ -1,23 +1,23 @@
 <%
-String user=(String)session.getAttribute("user");
+    String user = (String) session.getAttribute("user");
 
-if(user==null){
+    if (user == null) {
 
-response.sendRedirect("login.jsp");
+        response.sendRedirect("login.jsp");
 
-}
+    }
 %>
 
 <html>
-<head>
-<title>Welcome</title>
-</head>
+    <head>
+        <title>Welcome</title>
+    </head>
 
-<body>
+    <body>
 
-<h2>Welcome <%=user%></h2>
+        <h2>Welcome <%=user%></h2>
 
-<a href="logout.jsp">Logout</a>
+        <a href="logout.jsp">Logout</a>
 
-</body>
+    </body>
 </html>

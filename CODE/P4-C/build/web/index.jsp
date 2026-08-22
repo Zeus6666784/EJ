@@ -1,13 +1,13 @@
 <html>
-<head>
-    <title>Home</title>
-</head>
-<body>
+    <head>
+        <title>Home</title>
+    </head>
+    <body>
 
-<h2>User Registration and Login</h2>
+        <h2>User Registration and Login</h2>
 
-<a href="register.jsp">Register</a><br><br>
-<a href="login.jsp">Login</a>
+        <a href="register.jsp">Register</a><br><br>
+        <a href="login.jsp">Login</a>
 
-</body>
+    </body>
 </html>
